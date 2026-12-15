@@ -1,0 +1,31 @@
+{
+  "name": "playwright-e2e-sample",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript E2E sample against a public demo shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:repeat": "playwright test --repeat-each=5",
+    "ui": "playwright test --ui",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-plugin-playwright": "^2.12.3",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
